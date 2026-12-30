@@ -3,9 +3,9 @@
 name: Tutup sesi
 on:
   schedule:
-    - cron: "0 16 22 12 *"
-    - cron: "10 16 22 12 *"
-    - cron: "40 16 22 12 *"
+    - cron: "0 16 6 1 *"
+    - cron: "10 16 6 1 *"
+    - cron: "40 16 6 1 *"
   workflow_dispatch:
 permissions:
   contents: write

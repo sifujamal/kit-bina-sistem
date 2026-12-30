@@ -6,7 +6,7 @@ Agent yang menukar idea bisnes kepada brief, blueprint dan prototaip sistem. Edi
 
 | Dibuka | Ditutup |
 |---|---|
-| 1:45 tengah hari, 17 Disember 2026 | **11:59 malam, 22 Disember 2026** |
+| 30 Disember 2026 (dibuka semula) | **11:59 malam, 6 Januari 2027** |
 
 Waktu Malaysia. Kit ini berkunci masa. Selepas waktu tutup, arahannya tidak boleh dibuka lagi.
 
